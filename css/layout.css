@@ -1,0 +1,28 @@
+.wrap{width:min(68rem,100% - 2.5rem);margin-inline:auto}
+nav{position:sticky;top:0;z-index:2;display:flex;gap:1.5rem;overflow-x:auto;padding:.8rem max(1.25rem,(100% - 68rem)/2);background:var(--bg);border-bottom:1px solid var(--line)}
+nav a{text-decoration:none;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:center;padding-block:5rem}
+.role{font-size:1.2rem;color:var(--soft)}
+.contact{list-style:none;padding:0;overflow-wrap:anywhere}
+.stack{margin:0;display:grid;gap:1.4rem;text-align:center}
+.stack div{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1rem}
+.stack div+div::before{content:"";position:absolute;left:50%;bottom:100%;height:1.4rem;border-left:2px solid var(--accent)}
+.stack small{display:block}
+figcaption{font-size:.85rem;color:var(--soft)}
+section{padding-block:2.5rem;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr 2fr;column-gap:2rem;margin-bottom:1.2rem}
+.row .meta{grid-row:2}.row p:last-child{grid-column:2;grid-row:1/3}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.25rem;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover,.card:focus-within{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 8px 24px #8b5cf626}
+dl{display:grid;grid-template-columns:12rem 1fr;gap:.6rem 1.5rem}dt{color:var(--soft)}dd{margin:0}
+.qr{display:none}
+footer{padding-block:2rem}
+dialog{width:min(30rem,100% - 2rem);background:var(--alt);color:var(--text);border:1px solid var(--accent);border-radius:12px;padding:1.5rem}
+dialog::backdrop{background:#000a}
+dialog svg{width:100%;height:auto}
+.js .reveal{opacity:0;transform:translateY(12px);transition:opacity .5s,transform .5s}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:44rem){.hero{grid-template-columns:1fr;padding-block:2.5rem}.row,dl{grid-template-columns:1fr}.row .meta,.row p:last-child{grid-area:auto}dd{margin-bottom:.6rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.js .reveal{opacity:1;transform:none}.card:hover{transform:none}}
